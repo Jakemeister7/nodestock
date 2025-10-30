@@ -1,0 +1,21 @@
+{
+  "name": "nodestock",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index",
+    "dev": "nodemon index"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "exphbs": "^1.2.0",
+    "express": "^5.1.0",
+    "express-handlebars": "^5.3.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
