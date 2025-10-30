@@ -1,3 +1,5 @@
+// Stock Market Portfolio App by Jakemeister7
+
 const express = require('express');
 const app = express();
 const path = require('path');
